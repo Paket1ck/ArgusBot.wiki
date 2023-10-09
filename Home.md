@@ -1,1 +1,2 @@
-Welcome to the ArgusBot wiki!
+**ArgusBot wiki**
+Бот разработан для нахождения и удаления запрещенных слов.
